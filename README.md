@@ -525,7 +525,6 @@ MIT License - See [LICENSE](LICENSE) file for details.
 **Maintainer**: Alexander Garcia
 
 - GitHub: [@asg5704](https://github.com/asg5704)
-- Email: asg5704@gmail.com
 
 **Repository**: [https://github.com/asg5704/oauth-guardian](https://github.com/asg5704/oauth-guardian)
 
